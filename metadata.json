@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Laundry Club",
+  "description": "Online booking and management app for Laundry Club service in Kozhikode, Kerala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
